@@ -6,7 +6,7 @@ Feel free to fork and make your own changes!
 
 - Font: Fira Code
 - Colorscheme: Gruvbox Dark
-- Cat Gif: [Here](https://twitter.com/avogado6/status/1165595520967954432?s=19)
+- reu Gif: [Here](https://tenor.com/view/reuniclus-pokemon-pokemon-amie-shiny-pokemon-gif-9388138983941063666)
 
 ![startpage](startpage.gif)
 
